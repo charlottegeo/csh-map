@@ -88,6 +88,7 @@ def get_groups(app):
     groups['rtp'] = _ldap_get_group_members(app, "active_rtp")
     groups['3da'] = _ldap_get_group_members(app, "active_3da")
     groups['mpa'] = get_active_group_members(app, "mediapcadmin")
+    groups['segfault'] = get_active_group_members(app, "segfault")
     groups['devcade'] = get_active_group_members(app, "devcade")
     groups['eboard'] = _ldap_construct_eboard_dictionary(app)
 

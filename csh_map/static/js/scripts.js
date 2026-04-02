@@ -184,6 +184,8 @@ function updateResidents(roomNum) {
         case "3121":
             $modalTitle.css('textTransform', 'capitalize');
             updateModalTitle("Restroom");
+            updateModalBody(groups['segfault']);
+            break;
         default:
             residents = onfloors[roomNum];
             if (typeof(residents) == 'undefined') {
